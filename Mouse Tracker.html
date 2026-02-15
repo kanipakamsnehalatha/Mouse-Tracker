@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mouse Tracker</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: #f4f4f4;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #tracker {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      background-color: black;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="tracker">X: 0, Y: 0</div>
+  <p>Move your mouse to see the coordinates</p>
+
+  <script>
+    const tracker = document.getElementById("tracker");
+
+    document.addEventListener("mousemove", function(event) {
+      tracker.textContent = "X: " + event.clientX + ", Y: " + event.clientY;
+    });
+  </script>
+
+</body>
+</html>
